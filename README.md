@@ -3,10 +3,10 @@
 ## 📊 Current Stats
 
 ```
-🔥 Current Streak: 4 days
-🏃 Total Running Days: 319
-📅 Last Run: 2026-11-28
-📆 Today: 2026-11-28
+🔥 Current Streak: 1 days
+🏃 Total Running Days: 320
+📅 Last Run: 2026-12-03
+📆 Today: 2026-12-03
 ```
 
 ## 📈 Streak History
@@ -16,20 +16,20 @@
 📊 Average Streak: 6.2 days
 🔥 Total Streaks: 46
 📅 First Run: 2025-03-03
-⏱️  Days Active: 319 days
-💯 Consistency: 50.2% (319/636 days)
+⏱️  Days Active: 320 days
+💯 Consistency: 49.9% (320/641 days)
 ```
 
 ## 📅 This Month
 
 ```
-November 2026
+December 2026
 Su Mo Tu We Th Fr Sa
-+1 +2 +3 +4 +5 +6 +7 
-+8  9 +10 +11 12 13 +14 
-+15 +16 +17 18 19 +20 21 
-22 23 +24 25 +26 +27 *28 
-29 30 
+       1  2 *3  4  5 
+ 6  7  8  9 10 11 12 
+13 14 15 16 17 18 19 
+20 21 22 23 24 25 26 
+27 28 29 30 31 
 
 Legend: *Today+Ran  +Ran  [Today]
 ```
@@ -37,21 +37,21 @@ Legend: *Today+Ran  +Ran  [Today]
 ## 📊 Last 4 Weeks
 
 ```
-Week 10/31-11/6   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 7 runs
-Week 11/7-11/13   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓              4 runs
-Week 11/14-11/20  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓          5 runs
-Week 11/21-11/27  ▓▓▓▓▓▓▓▓▓▓▓▓▓                  3 runs
+Week 11/5-11/11   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 6 runs
+Week 11/12-11/18  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓           4 runs
+Week 11/19-11/25  ▓▓▓▓▓▓▓▓▓▓                     2 runs
+Week 11/26-12/2   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓                3 runs
 ```
 
 ## 📊 Last 6 Months
 
 ```
-Jun 2026  ██████████████████████████████████████████ 25 runs
 Jul 2026  ███████████████████████████████████████████████ 28 runs
 Aug 2026  ██████████████████████████████████████████████████ 30 runs
 Sep 2026  █████████████████████████████████████████████ 27 runs
 Oct 2026  ████████████████████████████████████████ 24 runs
 Nov 2026  ████████████████████████████████ 19 runs
+Dec 2026  ██ 1 runs
 ```
 
 ## 📊 Day of Week Breakdown
@@ -61,7 +61,7 @@ Sunday     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
 Monday     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓   49 runs
 Tuesday    ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      44 runs
 Wednesday  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      45 runs
-Thursday   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      45 runs
+Thursday   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓     46 runs
 Friday     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓           35 runs
 Saturday   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 53 runs
 
