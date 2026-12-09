@@ -3,10 +3,10 @@
 ## 📊 Current Stats
 
 ```
-🔥 Current Streak: 4 days
-🏃 Total Running Days: 323
-📅 Last Run: 2026-12-06
-📆 Today: 2026-12-06
+🔥 Current Streak: 1 days
+🏃 Total Running Days: 324
+📅 Last Run: 2026-12-09
+📆 Today: 2026-12-09
 ```
 
 ## 📈 Streak History
@@ -16,8 +16,8 @@
 📊 Average Streak: 6.1 days
 🔥 Total Streaks: 47
 📅 First Run: 2025-03-03
-⏱️  Days Active: 323 days
-💯 Consistency: 50.2% (323/644 days)
+⏱️  Days Active: 324 days
+💯 Consistency: 50.1% (324/647 days)
 ```
 
 ## 📅 This Month
@@ -26,7 +26,7 @@
 December 2026
 Su Mo Tu We Th Fr Sa
        1  2 +3 +4 +5 
-*6  7  8  9 10 11 12 
++6  7  8 *9 10 11 12 
 13 14 15 16 17 18 19 
 20 21 22 23 24 25 26 
 27 28 29 30 31 
@@ -37,10 +37,10 @@ Legend: *Today+Ran  +Ran  [Today]
 ## 📊 Last 4 Weeks
 
 ```
-Week 11/8-11/14   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 4 runs
-Week 11/15-11/21  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 4 runs
-Week 11/22-11/28  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 4 runs
-Week 11/29-12/5   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓        3 runs
+Week 11/11-11/17  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 5 runs
+Week 11/18-11/24  ▓▓▓▓▓▓▓▓▓▓▓▓                   2 runs
+Week 11/25-12/1   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓             3 runs
+Week 12/2-12/8    ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓       4 runs
 ```
 
 ## 📊 Last 6 Months
@@ -51,7 +51,7 @@ Aug 2026  ███████████████████████�
 Sep 2026  █████████████████████████████████████████████ 27 runs
 Oct 2026  ████████████████████████████████████████ 24 runs
 Nov 2026  ████████████████████████████████ 19 runs
-Dec 2026  ███████ 4 runs
+Dec 2026  ████████ 5 runs
 ```
 
 ## 📊 Day of Week Breakdown
@@ -60,7 +60,7 @@ Dec 2026  ███████ 4 runs
 Sunday     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓    49 runs
 Monday     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓    49 runs
 Tuesday    ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓       44 runs
-Wednesday  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      45 runs
+Wednesday  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓     46 runs
 Thursday   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓     46 runs
 Friday     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓           36 runs
 Saturday   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 54 runs
