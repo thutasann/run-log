@@ -328,16 +328,22 @@ export const exerciseDates = [
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
 ] as const;
 
 export const streak = {
-  "current_streak": 1,
-  "total_days": 324,
-  "last_updated": "2026-12-09"
+  "current_streak": 2,
+  "total_days": 325,
+  "last_updated": "2026-12-10"
 } as const;
 
 export const stravaActivities = [
+  {
+    "date": "2026-12-10",
+    "id": "21296224866",
+    "url": "https://www.strava.com/activities/21296224866"
+  },
   {
     "date": "2026-12-09",
     "id": "21283834492",
