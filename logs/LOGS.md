@@ -4,6 +4,7 @@
 
 | Date | Status |
 |------|--------|
+| 2026-12-22 | ✅ Ran |
 | 2026-12-20 | ✅ Ran |
 | 2026-12-15 | ✅ Ran |
 | 2026-12-14 | ✅ Ran |
@@ -23,7 +24,6 @@
 | 2026-11-17 | ✅ Ran |
 | 2026-11-16 | ✅ Ran |
 | 2026-11-15 | ✅ Ran |
-| 2026-11-14 | ✅ Ran |
 
 ## Strava Activities
 
@@ -354,6 +354,14 @@
 
 
 
+
+
+### 2026-12-22
+[View on Strava](https://www.strava.com/activities/21431915175)
+
+```.html
+<div class="strava-embed-placeholder" data-embed-type="activity" data-embed-id="21431915175" data-style="standard"></div><script src="https://strava-embeds.com/embed.js"></script>
+```
 
 ### 2026-12-20
 [View on Strava](https://www.strava.com/activities/21407168149)
