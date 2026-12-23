@@ -3,9 +3,9 @@
 ## 📊 Current Stats
 
 ```
-🔥 Current Streak: 2 days
-🏃 Total Running Days: 331
-📅 Last Run: 2026-12-22
+🔥 Current Streak: 3 days
+🏃 Total Running Days: 332
+📅 Last Run: 2026-12-23
 📆 Today: 2026-12-23
 ```
 
@@ -13,11 +13,11 @@
 
 ```
 🏆 Longest Streak: 32 days
-📊 Average Streak: 6.0 days
-🔥 Total Streaks: 49
+📊 Average Streak: 5.9 days
+🔥 Total Streaks: 50
 📅 First Run: 2025-03-03
-⏱️  Days Active: 331 days
-💯 Consistency: 50.2% (331/660 days)
+⏱️  Days Active: 332 days
+💯 Consistency: 50.2% (332/661 days)
 ```
 
 ## 📅 This Month
@@ -28,7 +28,7 @@ Su Mo Tu We Th Fr Sa
        1  2 +3 +4 +5 
 +6  7  8 +9 +10 11 +12 
 +13 +14 +15 16 17 18 19 
-+20 21 +22 [2 24 25 26 
++20 21 +22 *23 24 25 26 
 27 28 29 30 31 
 
 Legend: *Today+Ran  +Ran  [Today]
@@ -51,7 +51,7 @@ Aug 2026  ███████████████████████�
 Sep 2026  █████████████████████████████████████████████ 27 runs
 Oct 2026  ████████████████████████████████████████ 24 runs
 Nov 2026  ████████████████████████████████ 19 runs
-Dec 2026  ████████████████████ 12 runs
+Dec 2026  ██████████████████████ 13 runs
 ```
 
 ## 📊 Day of Week Breakdown
@@ -60,7 +60,7 @@ Dec 2026  ████████████████████ 12 runs
 Sunday     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓   51 runs
 Monday     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓    50 runs
 Tuesday    ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      46 runs
-Wednesday  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      46 runs
+Wednesday  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓     47 runs
 Thursday   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓     47 runs
 Friday     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓           36 runs
 Saturday   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 55 runs
